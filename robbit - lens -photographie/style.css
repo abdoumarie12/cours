@@ -1,0 +1,55 @@
+h1 {
+    font-size: 3.5em;
+    color:  #F9F8FF;
+    font-family: "Montserrat", sans-serif;
+}
+h2{
+    color: white;
+}
+ul{
+    color: white;
+}
+p{
+    font-size: 1.1em;
+    font-family: "Manrope", sans-serif;
+    font-style: normal;
+    color:  #F9F8FF;
+}
+a{
+    text-align: end;
+    font-size: 1em;
+    font-family:"Manrope", sans-serif;
+    color: black;
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline;
+}
+em{
+    color: #A5B4FC;
+    font-style: normal;
+}
+.header{
+    background-color: white;
+}
+.footer{
+    background-color: white;
+}
+body{
+    background-color:  #1F2039;
+}
+h5{
+    color:  #F9F8FF;
+}
+.lien{
+    background: linear-gradient(#8E86B5,#ACAEED);
+    font-family:"Manrope", sans-serif;
+    border-radius: 50px;
+}
+.a-propos{
+border-right: 1px solid; color: #8e86b5;
+border-bottom: 1px solid; color: #8e86b5;
+}
+.lien:hover{
+    background: linear-gradient(#696484,#8788BA );
+}
